@@ -1,0 +1,194 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/*======================
+    VARIABLES
+======================*/
+
+:root{
+
+    --main:#00d4ff;
+    --secondary:#38bdf8;
+    --white:#ffffff;
+    --black:#000;
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#cbd5e1;
+    --border:rgba(255,255,255,.1);
+
+}
+
+#btn {
+    background: #38bdf8;
+}
+body{
+    background: black;
+    color: white;
+}
+
+header{
+    background:#333;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+.skills {
+    background: var(--bg);
+}
+
+.skills-box {
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill {
+    margin-bottom: 3rem;
+}
+
+.skill h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.skill h3::after {
+    content: attr(data-percent);
+    color: var(--main);
+    font-size: 1.6rem;
+}
+
+/* Progress Bar */
+
+.progress {
+    width: 100%;
+    height: 14px;
+    background: #1f2937;
+    border-radius: 50px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, var(--main), var(--secondary));
+    border-radius: 50px;
+    position: relative;
+    animation: progressBar 2s ease;
+}
+
+@keyframes progressBar {
+    from {
+        width: 0;
+    }
+}
+
+
+.hero img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+.hero h2{
+    margin-top:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:#333;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#555;
+}
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    margin:10px;
+}
+
+.project{
+    background: #0f172a;
+    margin:20px auto;
+    padding:20px;
+    width:300px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(10,10,0,0.2);
+}
+
+.contact{
+    background:var(--bg);
+}
+
+.contact form{
+    max-width:800px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding: 8px;
+    margin-bottom:1rem;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:var(--card);
+    color:var(--white);
+    font-size:1rem;
+    border:1px solid var(--border);
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    border-color:var(--main);
+}
+
+.contact textarea{
+    resize:vertical;
+}
+
+.contact button{
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
